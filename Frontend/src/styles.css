@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+/*
+ * O scroll da página é do documento, não do <body>: com `height: 100%` e
+ * `overflow-x: hidden` no body, o browser fazia dele uma caixa de scroll
+ * própria — e o router, que só mexe no documento, deixava de conseguir
+ * subir ao topo ao mudar de página.
+ */
+html {
+  height: 100%;
+  /* Impede que um elemento largo (tabela, etc.) empurre a página toda de lado no telemóvel */
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: #060b16;
+  color: #e5e9f2;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  max-width: 100%;
+}
+
+/* As tabelas largas fazem scroll dentro do seu contentor, não na página inteira */
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(230, 182, 76, 0.35);
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0a1122; }
+::-webkit-scrollbar-thumb { background: #1c3160; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #24407c; }
+
+@layer components {
+  .gov-card {
+    @apply bg-navy-900/80 border border-white/5 rounded-xl shadow-lg shadow-black/40 backdrop-blur;
+  }
+  .gov-label {
+    @apply text-[11px] uppercase tracking-[0.18em] text-slate-400 font-semibold;
+  }
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 border border-white/10 hover:border-gold-500/60 hover:text-gold-400 text-slate-200 px-4 py-2 rounded-lg transition-colors;
+  }
+  /* Botão só de ícone: quadrado, com o mesmo contorno do btn-ghost. */
+  .acao-icone {
+    @apply inline-flex items-center justify-center gap-1 h-8 min-w-8 px-2 border border-white/10 rounded-lg
+           text-slate-300 hover:border-gold-500/60 hover:text-gold-400 transition-colors;
+  }
+  .field {
+    @apply w-full bg-navy-950/70 border border-white/10 rounded-lg px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-gold-500/70 focus:ring-1 focus:ring-gold-500/40;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full;
+  }
+}
+
+/*
+  Texto escrito com formatação (descrição de uma queixa, por exemplo).
+
+  Vive aqui, e não no componente, porque o conteúdo entra por [innerHTML]: o
+  CSS encapsulado do Angular não chega a elementos criados assim.
+*/
+.texto-queixa b, .texto-queixa strong { font-weight: 700; color: #fff; }
+.texto-queixa i, .texto-queixa em { font-style: italic; }
+.texto-queixa u { text-decoration: underline; }
+.texto-queixa ul { list-style: disc; padding-left: 1.4rem; }
+.texto-queixa ol { list-style: decimal; padding-left: 1.4rem; }
+.texto-queixa li { margin: 0.15rem 0; }
+.texto-queixa p { margin: 0.35rem 0; }
+.texto-queixa blockquote { border-left: 2px solid rgb(255 255 255 / 0.15); padding-left: 0.75rem; color: rgb(203 213 225); }
+
+/* A mesma razão na caixa onde se escreve: o browser é que cria estas etiquetas. */
+.texto-rico:empty::before { content: attr(data-vazio); color: rgb(100 116 139); }
+.texto-rico b, .texto-rico strong { font-weight: 700; color: #fff; }
+.texto-rico i, .texto-rico em { font-style: italic; }
+.texto-rico u { text-decoration: underline; }
+.texto-rico ul { list-style: disc; padding-left: 1.4rem; }
+.texto-rico ol { list-style: decimal; padding-left: 1.4rem; }
+.texto-rico li { margin: 0.15rem 0; }
+.texto-rico p { margin: 0.35rem 0; }

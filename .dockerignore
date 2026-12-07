@@ -1,0 +1,17 @@
+# Frontend
+Frontend/node_modules
+Frontend/dist
+Frontend/.angular
+
+# Backend
+Backend/vendor
+Backend/node_modules
+Backend/.env
+Backend/storage/*.key
+Backend/storage/logs/*.log
+
+# Geral
+.git
+.idea
+.vscode
+*.log

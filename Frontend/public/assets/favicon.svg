@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M32 2 C 42 6.5 51 7.3 59 6.3 V 31 C 59 46.5 47.6 56 32 62 C 16.4 56 5 46.5 5 31 V 6.3 C 13 7.3 22 6.5 32 2 Z" fill="#e6b64c"/>
+  <path d="M32 6.5 C 41 10.4 49 11.2 55 10.5 V 31 C 55 44 45.5 52.4 32 57.6 C 18.5 52.4 9 44 9 31 V 10.5 C 15 11.2 23 10.4 32 6.5 Z" fill="#0f1a30"/>
+  <g stroke="#e6b64c" stroke-width="2.6" stroke-linecap="round">
+    <line x1="32" y1="38" x2="32" y2="15"/><line x1="32" y1="38" x2="19" y2="19"/><line x1="32" y1="38" x2="45" y2="19"/>
+    <line x1="32" y1="38" x2="13" y2="29"/><line x1="32" y1="38" x2="51" y2="29"/>
+  </g>
+  <path d="M15 38 A 17 17 0 0 1 49 38 Z" fill="#0f1a30"/>
+  <path d="M18 38 A 14 14 0 0 1 46 38 Z" fill="#f5d485"/>
+  <path d="M32 22.5 l3.3 9.5 10 .2 -8 6.1 2.9 9.6 -8.2 -5.7 -8.2 5.7 2.9 -9.6 -8 -6.1 10 -.2z" fill="#e6b64c" stroke="#0f1a30" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="13" y="40" width="38" height="3" rx="1.5" fill="#e6b64c"/>
+  <path d="M19 47.5 q 3.25 -2 6.5 0 t 6.5 0 t 6.5 0 t 6.5 0" fill="none" stroke="#e6b64c" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

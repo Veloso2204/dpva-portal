@@ -1,0 +1,28 @@
+# ===== Frontend (Angular) =====
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+Frontend/npm-debug.log
+
+# ===== Backend (Laravel) =====
+Backend/vendor/
+Backend/node_modules/
+Backend/.env
+Backend/.env.backup
+Backend/storage/*.key
+Backend/storage/logs/*.log
+Backend/storage/framework/cache/*
+Backend/storage/framework/sessions/*
+Backend/storage/framework/views/*
+Backend/public/storage
+Backend/.phpunit.result.cache
+
+# ===== Geral =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# ===== Local =====
+.claude/
