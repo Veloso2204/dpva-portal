@@ -23,9 +23,8 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // Apenas dados essenciais: agentes, frota, código penal, nível de alerta.
-        // Os restantes registos (civis, queixas, apreensões, marcações, jurídico,
-        // patrulhas, inventário) são criados em uso real — sem dados fictícios.
+        // Dados de demonstração (todos fictícios): agentes, frota, código penal,
+        // nível de alerta, regulamento, códigos de rádio e algum conteúdo de exemplo.
         (new RosterSeeder())->run(); // quadro de efetivos (fictício)
         $this->seedVehicles();
         $this->seedPenalCode();
@@ -33,6 +32,7 @@ class DatabaseSeeder extends Seeder
         $this->seedUnits();
         $this->seedMop();
         (new CommCodeSeeder())->run();
+        (new DemoContentSeeder())->run(); // notícias, relatórios FTO e de patrulha
     }
 
     private function assignDivisionsByRank(): void

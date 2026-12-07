@@ -36,6 +36,22 @@ departamento.
 | **Deploy** | Imagem Docker única (Angular compilado servido pelo Laravel/Apache), pronta para o Railway |
 | **Dimensão** | 44 controladores · 88 migrações · 15 páginas · 24 componentes partilhados |
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Página inicial com o nível de alerta da cidade" width="100%" />
+</p>
+
+| Frota | Corpo de Agentes |
+|---|---|
+| <img src="docs/screenshots/frota.png" alt="Frota" /> | <img src="docs/screenshots/efetivo.png" alt="Corpo de Agentes" /> |
+| **Código Penal** | **Recrutamento** |
+| <img src="docs/screenshots/codigo-penal.png" alt="Código Penal" /> | <img src="docs/screenshots/recrutamento.png" alt="Formulário de candidatura" /> |
+| **Portal do Cidadão** | **Painel de Comando** |
+| <img src="docs/screenshots/cidadao.png" alt="Portal do Cidadão" /> | <img src="docs/screenshots/admin.png" alt="Painel de Comando" /> |
+| **Área do Agente** | **Portal FTO** |
+| <img src="docs/screenshots/agente.png" alt="Área do Agente" /> | <img src="docs/screenshots/fto.png" alt="Relatórios de avaliação FTO" /> |
+
 ## Funcionalidades
 
 ### Site público
@@ -102,7 +118,7 @@ cp .env.example .env
 composer install
 php artisan key:generate
 # cria a base de dados "dpva_portal" no PostgreSQL e ajusta DB_* no .env
-php artisan migrate --seed        # tabelas + agentes, frota, código penal, regulamento
+php artisan migrate --seed        # tabelas + agentes, frota, código penal, regulamento e conteúdo de exemplo
 php artisan serve                 # http://localhost:8000
 ```
 

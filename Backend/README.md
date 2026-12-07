@@ -36,7 +36,7 @@ php artisan migrate --seed
 ```
 Cria as tabelas e insere os dados de demonstração (todos fictícios): 36 agentes com
 certificados, 6 viaturas, 45 artigos do código penal, regulamento interno, códigos de
-rádio, unidades e nível de alerta.
+rádio, unidades, nível de alerta, notícias e relatórios FTO e de patrulha de exemplo.
 
 ## Ligação simbólica do storage (fotos)
 
@@ -70,7 +70,7 @@ Backend/
 ├── config/                → app, database, cors, cache, session, ...
 ├── database/
 │   ├── migrations/        → esquema das tabelas
-│   ├── seeders/           → DatabaseSeeder, RosterSeeder, MopSeeder, CommCodeSeeder
+│   ├── seeders/           → DatabaseSeeder, RosterSeeder, MopSeeder, CommCodeSeeder, DemoContentSeeder
 │   └── data/penal_code.php → código penal fictício (seed)
 ├── routes/api.php         → definição dos endpoints
 └── .env                   → configuração (BD, CORS, APP_KEY)
